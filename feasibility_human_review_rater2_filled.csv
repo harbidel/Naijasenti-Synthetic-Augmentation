@@ -1,0 +1,113 @@
+language,item_id,generated_text,sentiment_label,rater_id,fluency_1to5,naturalness_1to5,language_authenticity_1to5,label_correct_yn,notes
+pcm,pcm_0001,"If I fit manage dis match, wetin go happen? 🤬",negative,rater_1,,,,,
+pcm,pcm_0001,"If I fit manage dis match, wetin go happen? 🤬",negative,rater_2,4.0,4.0,4.0,Y,"Clear, idiomatic Pidgin; negative sentiment is clear."
+pcm,pcm_0002,"Abeg, na wetin be dis wahala wey dem dey give us for school? Omo, dem no even fit gree we pass exam. 🔥",negative,rater_1,,,,,
+pcm,pcm_0002,"Abeg, na wetin be dis wahala wey dem dey give us for school? Omo, dem no even fit gree we pass exam. 🔥",negative,rater_2,4.0,4.0,4.0,Y,Mostly natural conversational Pidgin; negative complaint is clear.
+pcm,pcm_0003,"Na so person go buy expensive dress, come reach house na to find say e no fit enter. Wetin we go do na? #Frustration",negative,rater_1,,,,,
+pcm,pcm_0003,"Na so person go buy expensive dress, come reach house na to find say e no fit enter. Wetin we go do na? #Frustration",negative,rater_2,4.0,4.0,4.0,Y,Understandable and natural overall; negative frustration is clear.
+pcm,pcm_0004,Why dem go set exam wey no resemble wetin we study? E just be like say dem wan see us suffer! 😤,negative,rater_1,,,,,
+pcm,pcm_0004,Why dem go set exam wey no resemble wetin we study? E just be like say dem wan see us suffer! 😤,negative,rater_2,5.0,5.0,5.0,Y,Natural Pidgin construction and clearly negative.
+pcm,pcm_0005,"Abeg, make dem no talk say dem dey try! 👎🏿",negative,rater_1,,,,,
+pcm,pcm_0005,"Abeg, make dem no talk say dem dey try! 👎🏿",negative,rater_2,4.0,4.0,4.0,Y,Brief but natural; negative stance is clear.
+pcm,pcm_0006,I no understand why dem go give us project wey dey plenty pass all the course wey we do. Na punishment? 💔,negative,rater_1,,,,,
+pcm,pcm_0006,I no understand why dem go give us project wey dey plenty pass all the course wey we do. Na punishment? 💔,negative,rater_2,4.0,4.0,4.0,Y,Natural complaint; wording is understandable and negative.
+pcm,pcm_0007,Some people dey wear clothes wey be like say dem take am from floor. Na so fashion go take spoil for Naija? 🤦🏽‍♀️,negative,rater_1,,,,,
+pcm,pcm_0007,Some people dey wear clothes wey be like say dem take am from floor. Na so fashion go take spoil for Naija? 🤦🏽‍♀️,negative,rater_2,4.0,4.0,4.0,Y,Colloquial and understandable; negative criticism is clear.
+pcm,pcm_0008,"Chai, I dey reason wetin I go do wey go fit change my money matter. Everything dey cost too much, e don dey too much. #NawaO",negative,rater_1,,,,,
+pcm,pcm_0008,"Chai, I dey reason wetin I go do wey go fit change my money matter. Everything dey cost too much, e don dey too much. #NawaO",negative,rater_2,4.0,4.0,4.0,Y,"Natural-sounding complaint, though slightly repetitive; negative is correct."
+pcm,pcm_0009,"This salary dey weak my soul, I dey tire for this job.",negative,rater_1,,,,,
+pcm,pcm_0009,"This salary dey weak my soul, I dey tire for this job.",negative,rater_2,4.0,4.0,4.0,Y,Natural code-mixed Pidgin; clearly expresses dissatisfaction.
+pcm,pcm_0010,Every Sunday na only show dem dey put for the altar. Wetin happen to real prayers? I dey vex! @user,negative,rater_1,,,,,
+pcm,pcm_0010,Every Sunday na only show dem dey put for the altar. Wetin happen to real prayers? I dey vex! @user,negative,rater_2,3.0,3.0,3.0,Y,Understandable but religious phrasing is somewhat awkward; negative sentiment is clear.
+pcm,pcm_0011,"Me I go fit use my old phone small for now, na because no money for new one yet. E go still carry me go far.",neutral,rater_1,,,,,
+pcm,pcm_0011,"Me I go fit use my old phone small for now, na because no money for new one yet. E go still carry me go far.",neutral,rater_2,5.0,5.0,5.0,Y,Natural everyday Pidgin; mainly informational/neutral.
+pcm,pcm_0012,"Lagos network service dey crazy sometimes, abi na me dey experience am alone? Make I no dey mad for nothing!",neutral,rater_1,,,,,
+pcm,pcm_0012,"Lagos network service dey crazy sometimes, abi na me dey experience am alone? Make I no dey mad for nothing!",neutral,rater_2,5.0,5.0,5.0,Y,Natural conversational phrasing; asks a question without a strong sentiment.
+pcm,pcm_0013,"Omo, I see say dem dey sell new phone for discount this weekend. Make I check am out before e finish!",neutral,rater_1,,,,,
+pcm,pcm_0013,"Omo, I see say dem dey sell new phone for discount this weekend. Make I check am out before e finish!",neutral,rater_2,4.0,4.0,4.0,Y,"Natural enough; promotional interest is mild, so neutral is defensible."
+pcm,pcm_0014,You sabi say dem don launch new phone for market? I hear say e get better camera and battery life. 📱,neutral,rater_1,,,,,
+pcm,pcm_0014,You sabi say dem don launch new phone for market? I hear say e get better camera and battery life. 📱,neutral,rater_2,4.0,4.0,4.0,Y,Clear code-mixed Pidgin; neutral product description.
+pcm,pcm_0015,"Abeg, who fit tell me the difference between 4G and 5G network? I dey confuse small.",neutral,rater_1,,,,,
+pcm,pcm_0015,"Abeg, who fit tell me the difference between 4G and 5G network? I dey confuse small.",neutral,rater_2,5.0,5.0,5.0,Y,Natural question in Pidgin; neutral label fits.
+pcm,pcm_0016,"I just wan ask, how many people don try this new app wey sabi track your health? E dey work well?",neutral,rater_1,,,,,
+pcm,pcm_0016,"I just wan ask, how many people don try this new app wey sabi track your health? E dey work well?",neutral,rater_2,4.0,4.0,4.0,Y,Understandable conversational Pidgin; neutral inquiry.
+pcm,pcm_0017,Church today really fresh! The praise and worship sweet! Na so God dey show im presence! 🙌🏾,positive,rater_1,,,,,
+pcm,pcm_0017,Church today really fresh! The praise and worship sweet! Na so God dey show im presence! 🙌🏾,positive,rater_2,4.0,4.0,4.0,Y,Natural religious expression; clearly positive.
+pcm,pcm_0018,"Omo, my favorite actor dey on fire for dis latest movie! 🔥",positive,rater_1,,,,,
+pcm,pcm_0018,"Omo, my favorite actor dey on fire for dis latest movie! 🔥",positive,rater_2,4.0,4.0,4.0,Y,Natural code-mixing and clear praise; positive is correct.
+pcm,pcm_0019,"I no go lie, I dey feel proud as I dey watch Nigerian stories for screen! Dem dey tell our culture well well!",positive,rater_1,,,,,
+pcm,pcm_0019,"I no go lie, I dey feel proud as I dey watch Nigerian stories for screen! Dem dey tell our culture well well!",positive,rater_2,4.0,4.0,4.0,Y,Understandable and natural; pride and appreciation are positive.
+pcm,pcm_0020,"Did you even feel that Holy Spirit move today? E shock me! My faith don increase, and I dey ready for all better things wey dey come! 🙌🏿",positive,rater_1,,,,,
+pcm,pcm_0020,"Did you even feel that Holy Spirit move today? E shock me! My faith don increase, and I dey ready for all better things wey dey come! 🙌🏿",positive,rater_2,3.0,3.0,3.0,Y,Understandable but noticeably English-heavy and slightly awkward; positive sentiment is clear.
+pcm,pcm_0021,"Omo, dis new film wey I watch e sweet me die!",positive,rater_1,,,,,
+pcm,pcm_0021,"Omo, dis new film wey I watch e sweet me die!",positive,rater_2,5.0,5.0,5.0,Y,Very natural colloquial Pidgin; clearly positive.
+pcm,pcm_0022,Na this kind joy I dey find! Church family wey dey support us na true blessing.,positive,rater_1,,,,,
+pcm,pcm_0022,Na this kind joy I dey find! Church family wey dey support us na true blessing.,positive,rater_2,4.0,4.0,4.0,Y,Natural religious/community expression; positive label fits.
+pcm,pcm_0023,"Na so I dey feel God dey work for my life! Last month na struggle, now everything dey balance! God na you get all the glory! ✨",positive,rater_1,,,,,
+pcm,pcm_0023,"Na so I dey feel God dey work for my life! Last month na struggle, now everything dey balance! God na you get all the glory! ✨",positive,rater_2,4.0,4.0,4.0,Y,"Natural enough, with some repetition; clearly positive."
+pcm,pcm_0024,"Nigerian movies dey always make me smile, dem get correct jive!",positive,rater_1,,,,,
+pcm,pcm_0024,"Nigerian movies dey always make me smile, dem get correct jive!",positive,rater_2,3.0,3.0,3.0,Y,“Correct jive” sounds unusual here; meaning is clear and positive.
+pcm,pcm_0025,"Pastor message today really touch my heart, e motivate me! Na so faith dey grow.",positive,rater_1,,,,,
+pcm,pcm_0025,"Pastor message today really touch my heart, e motivate me! Na so faith dey grow.",positive,rater_2,4.0,4.0,4.0,Y,Natural and understandable; clearly positive.
+pcm,pcm_0026,"Abeg, who still dey feel that inspiration from last Sunday service? E strong no be small! God dey bless us well well! 🔥",positive,rater_1,,,,,
+pcm,pcm_0026,"Abeg, who still dey feel that inspiration from last Sunday service? E strong no be small! God dey bless us well well! 🔥",positive,rater_2,4.0,4.0,4.0,Y,Natural conversational/religious Pidgin; positive label fits.
+yor,yor_0001,Ṣé ńṣe ni wọn á ma ran wa n’ìdí? Àwọn olóṣèlú yìí ti dákẹ́ t'áwọn òtítọ́. #KíloNlo,negative,rater_1,,,,,
+yor,yor_0001,Ṣé ńṣe ni wọn á ma ran wa n’ìdí? Àwọn olóṣèlú yìí ti dákẹ́ t'áwọn òtítọ́. #KíloNlo,negative,rater_2,2.0,2.0,2.0,Y,Several awkward or unclear constructions; negative intent is suggested but not fully well formed.
+yor,yor_0002,"O dán wo pé, kó tó pé, mo ti wa n'iyalẹnu! Ẹyin olùkó, bóyá ẹ máa fi wa tán? @user",negative,rater_1,,,,,
+yor,yor_0002,"O dán wo pé, kó tó pé, mo ti wa n'iyalẹnu! Ẹyin olùkó, bóyá ẹ máa fi wa tán? @user",negative,rater_2,2.0,2.0,2.0,Y,Unnatural phrasing and unclear meaning; negative label is plausible but uncertain.
+yor,yor_0003,"Bẹ́ẹ̀ ni wọn ṣe ń fa  ẹ̀jọ́ kó àáyé àtàwọn ẹ̀ka, kó fi ṣàdánwò wa!! 😤 #SchoolFrustration",negative,rater_1,,,,,
+yor,yor_0003,"Bẹ́ẹ̀ ni wọn ṣe ń fa  ẹ̀jọ́ kó àáyé àtàwọn ẹ̀ka, kó fi ṣàdánwò wa!! 😤 #SchoolFrustration",negative,rater_2,1.0,1.0,1.0,Y,Sentence is largely malformed and difficult to interpret; label cannot be confidently verified.
+yor,yor_0004,Báwo ni a ṣe le ṣàkóso àìlera owó yìí? 😡,negative,rater_1,,,,,
+yor,yor_0004,Báwo ni a ṣe le ṣàkóso àìlera owó yìí? 😡,negative,rater_2,4.0,4.0,4.0,Y,Understandable Yoruba question; negative tone is conveyed by the financial hardship framing and emoji.
+yor,yor_0005,"Àwọn tí ń na oṣuwọn àwọn owó wa sinmi n'ibè, ṣùgbọ́n ìyà ni a wà. Kí ni iṣe wọn tumọ si, @user?",negative,rater_1,,,,,
+yor,yor_0005,"Àwọn tí ń na oṣuwọn àwọn owó wa sinmi n'ibè, ṣùgbọ́n ìyà ni a wà. Kí ni iṣe wọn tumọ si, @user?",negative,rater_2,2.0,2.0,2.0,Y,Awkward wording and unclear references; negative complaint is still apparent.
+yor,yor_0006,"Báwo ni a ṣe bẹ́ẹ̀ sùn láti ra tán, kò sí ẹnikẹ́ni tí ń fọ́ràn? @user kí ló ṣẹlẹ̀ sí àkókò wa?!",negative,rater_1,,,,,
+yor,yor_0006,"Báwo ni a ṣe bẹ́ẹ̀ sùn láti ra tán, kò sí ẹnikẹ́ni tí ń fọ́ràn? @user kí ló ṣẹlẹ̀ sí àkókò wa?!",negative,rater_2,1.0,1.0,1.0,Y,Highly unnatural and difficult to parse; sentiment label is not reliably assessable.
+yor,yor_0007,"RT @user: Súnmọ́ ẹ̀kọ́, gbogbo wa ni a n'ira kiri! Kí ni eleyi? #SchoolStress 😤",negative,rater_1,,,,,
+yor,yor_0007,"RT @user: Súnmọ́ ẹ̀kọ́, gbogbo wa ni a n'ira kiri! Kí ni eleyi? #SchoolStress 😤",negative,rater_2,2.0,2.0,2.0,Y,Fragmented/unclear wording; frustration is suggested but expression is not idiomatic.
+yor,yor_0008,"@user, kọ́ ẹkọ́ yìí kì í ran yín lọ́wọ́ oh! Ẹ jọwọ, ẹ wá ra awọn iwe yìí jẹ ki a róbọ!",negative,rater_1,,,,,
+yor,yor_0008,"@user, kọ́ ẹkọ́ yìí kì í ran yín lọ́wọ́ oh! Ẹ jọwọ, ẹ wá ra awọn iwe yìí jẹ ki a róbọ!",negative,rater_2,2.0,2.0,2.0,Y,Mixed and semantically confusing phrasing; negative tone is present but sentence quality is poor.
+yor,yor_0009,"Nibo lo ti ṣe tani ẹkọ́ yìí fún wa? Mo ti fa irẹ́pẹ̀! @user, ko si ọna tí a fi gbadun ẹ̀kọ́!",negative,rater_1,,,,,
+yor,yor_0009,"Nibo lo ti ṣe tani ẹkọ́ yìí fún wa? Mo ti fa irẹ́pẹ̀! @user, ko si ọna tí a fi gbadun ẹ̀kọ́!",negative,rater_2,2.0,2.0,2.0,Y,Multiple awkward constructions; frustration is clear enough for negative label.
+yor,yor_0010,"Gbogbo wọn fẹ́ràn láti fi ẹ̀sùn kàn mí fún gbogbo àwọn aṣiṣe ti wọn mẹ́lú. Kí lo nílò? Ikan ní mo n gbe, ọjọ́ ọ̀la a lẹ́sẹ̀. @user",negative,rater_1,,,,,
+yor,yor_0010,"Gbogbo wọn fẹ́ràn láti fi ẹ̀sùn kàn mí fún gbogbo àwọn aṣiṣe ti wọn mẹ́lú. Kí lo nílò? Ikan ní mo n gbe, ọjọ́ ọ̀la a lẹ́sẹ̀. @user",negative,rater_2,2.0,2.0,2.0,Y,Some recognizable Yoruba but substantial grammatical/semantic awkwardness; negative complaint is apparent.
+yor,yor_0011,Àwọn onibara ni ẹlẹ́gbẹ́rin 10% ni wọn ti ra kọ̀mpútà ni ọkọ yìí. Kí ni ìmọ̀ràn rẹ? #IseOwo #Oja,neutral,rater_1,,,,,
+yor,yor_0011,Àwọn onibara ni ẹlẹ́gbẹ́rin 10% ni wọn ti ra kọ̀mpútà ni ọkọ yìí. Kí ni ìmọ̀ràn rẹ? #IseOwo #Oja,neutral,rater_2,1.0,1.0,1.0,Y,Sentence is difficult to interpret and contains unnatural word order; neutral label cannot be confidently assessed.
+yor,yor_0012,Àwọn aṣáájú Nollywood ni wọnṣe éyìí loni. 🎬 #Entertainment,neutral,rater_1,,,,,
+yor,yor_0012,Àwọn aṣáájú Nollywood ni wọnṣe éyìí loni. 🎬 #Entertainment,neutral,rater_2,2.0,2.0,2.0,Y,Awkward construction; topic is neutral but the sentence is not idiomatic.
+yor,yor_0013,Ṣé ẹ́ ti gbọ́ album tuntun Burna Boy?,neutral,rater_1,,,,,
+yor,yor_0013,Ṣé ẹ́ ti gbọ́ album tuntun Burna Boy?,neutral,rater_2,4.0,4.0,4.0,Y,"Simple, understandable question; neutral label fits."
+yor,yor_0014,"Ibi-iṣowo tuntun  wa ni Ọjà Balogun, ti wa nibi ti a ti le ra gbogbo nkan. Kí n'ṣe èyí náà? #Oja #IseOwo",neutral,rater_1,,,,,
+yor,yor_0014,"Ibi-iṣowo tuntun  wa ni Ọjà Balogun, ti wa nibi ti a ti le ra gbogbo nkan. Kí n'ṣe èyí náà? #Oja #IseOwo",neutral,rater_2,2.0,2.0,2.0,Y,Understandable topic but awkward/repetitive construction; neutral label is plausible.
+yor,yor_0015,"Mo ní ìbéèrè, ṣe gbogbo àwọn ọmọde ní àǹfààní ikẹkọ́ lórí ìbáṣepọ̀? @user #education",neutral,rater_1,,,,,
+yor,yor_0015,"Mo ní ìbéèrè, ṣe gbogbo àwọn ọmọde ní àǹfààní ikẹkọ́ lórí ìbáṣepọ̀? @user #education",neutral,rater_2,3.0,3.0,3.0,Y,"Mostly understandable, though phrasing is somewhat unnatural; neutral question."
+yor,yor_0016,"Àwọn ewì tuntun wa ni Nollywood, àtọka to dára! @user",neutral,rater_1,,,,,
+yor,yor_0016,"Àwọn ewì tuntun wa ni Nollywood, àtọka to dára! @user",neutral,rater_2,1.0,1.0,1.0,Y,Semantically odd: “ewì” and Nollywood do not fit naturally in this sentence; neutral label only weakly supported.
+yor,yor_0017,Kilode ti gbogbo eniyan fi n sọ pe Afrobeats ni irawọ tuntun ni music? #MusicTalk,neutral,rater_1,,,,,
+yor,yor_0017,Kilode ti gbogbo eniyan fi n sọ pe Afrobeats ni irawọ tuntun ni music? #MusicTalk,neutral,rater_2,3.0,3.0,3.0,Y,Understandable but heavily code-mixed and not fully natural; neutral question.
+yor,yor_0018,"Bẹẹni, ìbáṣẹ́pọ̀ pẹ̀lú ẹbí ṣe pataki gan-an. @user @user #familygoals",neutral,rater_1,,,,,
+yor,yor_0018,"Bẹẹni, ìbáṣẹ́pọ̀ pẹ̀lú ẹbí ṣe pataki gan-an. @user @user #familygoals",neutral,rater_2,3.0,3.0,3.0,Y,"Meaning is broadly clear, but spelling/word choice is awkward; neutral statement."
+yor,yor_0019,"Ile-iṣẹ́ kópa sí i fi mọ́ akọrin tuntun kan n'ibè. Ẹ jọ̀wọ́, ṣé ẹ ti gbọ́ nípa @user tí yóò dá àjọsọpọ̀ ṣẹ́? #Ịsọ́ #Yoruba",neutral,rater_1,,,,,
+yor,yor_0019,"Ile-iṣẹ́ kópa sí i fi mọ́ akọrin tuntun kan n'ibè. Ẹ jọ̀wọ́, ṣé ẹ ti gbọ́ nípa @user tí yóò dá àjọsọpọ̀ ṣẹ́? #Ịsọ́ #Yoruba",neutral,rater_2,1.0,1.0,1.0,Y,Sentence is substantially malformed and difficult to understand; neutral label is uncertain.
+yor,yor_0020,Ibi ti à ń ráyé pọ̀ pẹ̀lú ẹbí ni mo fẹ́ lọ. @user @user #familytime,neutral,rater_1,,,,,
+yor,yor_0020,Ibi ti à ń ráyé pọ̀ pẹ̀lú ẹbí ni mo fẹ́ lọ. @user @user #familytime,neutral,rater_2,3.0,3.0,3.0,Y,"Meaning is partly understandable, but wording is awkward; neutral label is plausible."
+yor,yor_0021,"Wo èyí, mo ra àṣà tuntun, ẹ ti rí! #NewLook",positive,rater_1,,,,,
+yor,yor_0021,"Wo èyí, mo ra àṣà tuntun, ẹ ti rí! #NewLook",positive,rater_2,3.0,3.0,3.0,Y,Understandable but “àṣà tuntun” is contextually odd for a new look/outfit; positive intent is clear.
+yor,yor_0022,Ìṣẹ̀lẹ̀ fashion t’ó súnmọ́ mi nìyẹn! #Excited,positive,rater_1,,,,,
+yor,yor_0022,Ìṣẹ̀lẹ̀ fashion t’ó súnmọ́ mi nìyẹn! #Excited,positive,rater_2,2.0,2.0,2.0,Y,Awkward phrasing and unclear expression; excitement is suggested but not naturally expressed.
+yor,yor_0023,Super Eagles ti gba mi laanu! Ẹ se gan an! 🙌,positive,rater_1,,,,,
+yor,yor_0023,Super Eagles ti gba mi laanu! Ẹ se gan an! 🙌,positive,rater_2,2.0,2.0,2.0,Y,“gba mi laanu” is not an appropriate natural expression in this context; positive intent is apparent.
+yor,yor_0024,"Ẹ jọ̀ọ́, mo ti ra bọ́ọ̀tì tuntun! 🖤 Inú mi dùn pé a le wọ́ àṣà wa lónìí! #YorubaStyle @user",positive,rater_1,,,,,
+yor,yor_0024,"Ẹ jọ̀ọ́, mo ti ra bọ́ọ̀tì tuntun! 🖤 Inú mi dùn pé a le wọ́ àṣà wa lónìí! #YorubaStyle @user",positive,rater_2,3.0,3.0,3.0,Y,"Mostly understandable, though some wording is awkward; positive sentiment is clear."
+yor,yor_0025,"Owo epo ti dinku, a n ri ilọsiwaju! #Nigeria",positive,rater_1,,,,,
+yor,yor_0025,"Owo epo ti dinku, a n ri ilọsiwaju! #Nigeria",positive,rater_2,4.0,4.0,4.0,Y,Clear and reasonably natural statement; positive progress framing fits.
+yor,yor_0026,"Ojú méjèèjì, inú mi yá! A ṣe àfihàn àṣà wa, gbogbo wa ní ẹ̀wà! @user, lo máa gira! 😍 #ProudYoruba",positive,rater_1,,,,,
+yor,yor_0026,"Ojú méjèèjì, inú mi yá! A ṣe àfihàn àṣà wa, gbogbo wa ní ẹ̀wà! @user, lo máa gira! 😍 #ProudYoruba",positive,rater_2,2.0,2.0,2.0,Y,Several unnatural or unclear phrases; positive pride/joy is nevertheless apparent.
+yor,yor_0027,"Ojó ẹni lẹ́hìn yìí, gbogbo wa ni yóò ní ayọ́! ☀️😊",positive,rater_1,,,,,
+yor,yor_0027,"Ojó ẹni lẹ́hìn yìí, gbogbo wa ni yóò ní ayọ́! ☀️😊",positive,rater_2,3.0,3.0,3.0,Y,"Understandable hopeful statement, but the opening expression is awkward; positive label fits."
+yor,yor_0028,Inú mi dùn pé mo ti gba iṣẹ tuntun. Ọlọrun yóò gbo wa! #NewJob @user,positive,rater_1,,,,,
+yor,yor_0028,Inú mi dùn pé mo ti gba iṣẹ tuntun. Ọlọrun yóò gbo wa! #NewJob @user,positive,rater_2,4.0,4.0,4.0,Y,Clear and fairly natural; positive sentiment is explicit.
+yor,yor_0029,Mo ní ìbáṣepọ̀ tó dára pẹlu awọn alabaṣiṣẹ́ mi. A gbàgbọ́pé iṣẹ́ yìí yóò lọ́rẹ fún gbogbo wa! #Teamwork @user,positive,rater_1,,,,,
+yor,yor_0029,Mo ní ìbáṣepọ̀ tó dára pẹlu awọn alabaṣiṣẹ́ mi. A gbàgbọ́pé iṣẹ́ yìí yóò lọ́rẹ fún gbogbo wa! #Teamwork @user,positive,rater_2,3.0,3.0,3.0,Y,Generally understandable but has awkward phrasing and spacing; positive label fits.
+yor,yor_0030,"Ọmọ mi yá! Mo ti da ẹyà owó mi pọ̀, inú mi dùn pé gbogbo àlá mi n bà a ṣẹ! #SuccessStory @user",positive,rater_1,,,,,
+yor,yor_0030,"Ọmọ mi yá! Mo ti da ẹyà owó mi pọ̀, inú mi dùn pé gbogbo àlá mi n bà a ṣẹ! #SuccessStory @user",positive,rater_2,2.0,2.0,2.0,Y,Multiple errors and unclear expressions; intended success/joy is positive but wording is weak.
